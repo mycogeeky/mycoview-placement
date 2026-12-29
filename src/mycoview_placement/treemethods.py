@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-REPO = "https://github.com/donnbialik/mycoview-placement/blob/main/"
+REPO = "https://github.com/mycogeeky/mycoview-placement/blob/main/"
 
 CITE = {
     "ITSx": ("Bengtsson-Palme et al. 2013, Methods Ecol Evol 4:914-919", "10.1111/2041-210X.12073"),

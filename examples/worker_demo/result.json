@@ -9,7 +9,7 @@
  },
  "methods": [
   {
-   "citation": "MycoView placement engine, https://github.com/donnbialik/mycoview-placement (BSD 3-Clause)",
+   "citation": "MycoView placement engine, https://github.com/mycogeeky/mycoview-placement (BSD 3-Clause)",
    "name": "mycoview-placement",
    "used_for": "this engine: verdict rules and evidence summary",
    "version": "0.5.0 (rules 0.4.0)"
@@ -116,37 +116,37 @@
   {
    "evidence": [
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "method": "Genus check: adjusted identity to every genus the tool has built",
      "result": "Closest genus: Clitocybula. Best per genus: Clitocybula 100.00% (Clitocybula lacerata) | Megacollybia 84.98% (Megacollybia clitocyboidea). Closest single reference: Clitocybula lacerata PV121498.1 [unknown; ingroup in Clitocybula tree] 100.00% (query covered 94%)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "method": "Query sequence",
      "result": "559 bases fitted into the reference alignment; full length"
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "method": "Placement on the reference tree (EPA-ng)",
      "result": "Lands next to Clitocybula lacerata (LT854021.1); among Clitocybula. Best spot holds 9.48% of the placement weight; 7 spot(s) hold 95%. EDPL 0. Pendant length 0.0001; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names (support SH-aLRT/UFBoot 99/99)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "method": "Species groups from the tree (mPTP on the tree with the query grafted in)",
      "result": "Groups it with 37 references: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "method": "Species groups from distances (ASAP, best-scoring grouping decides)",
      "result": "Groups it with 37 references: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names. Second-best grouping: Groups it with 22 references: Clitocybula lacerata ×19 (9 documented); Clitocybula sp. ×2 (1 documented); Clitocybula ×1 (0 documented)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "method": "Adjusted identity (MycoBLAST rules) to every reference",
      "result": "Closest: 100.00% Clitocybula lacerata PV121498.1 [unknown]; 99.67% Clitocybula lacerata PZ491501.1 [unknown]; 99.67% Clitocybula lacerata PZ491502.1 [unknown]. Clitocybula's calibrated same-species range is 98.60% or more."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
      "method": "How often the tool was right on Clitocybula (benchmark: hide a known sequence, put it back)",
      "result": "Not Clitocybula: 32 right, 0 wrong, 0 unresolved of 32 (right 89.3-100.0%, 95% interval); Same as (a described species): 45 right, 0 wrong, 0 unresolved of 45 (right 92.1-100.0%, 95% interval); 1 test(s) ended Unresolved."
     }
@@ -224,32 +224,32 @@
    "walkthrough": [
     {
      "answer": "Closest genus: Clitocybula. Best per genus: Clitocybula 100.00% (Clitocybula lacerata) | Megacollybia 84.98% (Megacollybia clitocyboidea). Closest single reference: Clitocybula lacerata PV121498.1 [unknown; ingroup in Clitocybula tree] 100.00% (query covered 94%).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "question": "Which genus is it closest to?"
     },
     {
      "answer": "559 bases fitted into the reference alignment; full length",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "question": "Is the sequence long enough to judge?"
     },
     {
      "answer": "Lands next to Clitocybula lacerata (LT854021.1); among Clitocybula. Best spot holds 9.48% of the placement weight; 7 spot(s) hold 95%. EDPL 0. Pendant length 0.0001; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names (support SH-aLRT/UFBoot 99/99).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "question": "Where does it land on the tree?"
     },
     {
      "answer": "Groups it with 37 references: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names.",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "question": "Which species group does the tree put it in?"
     },
     {
      "answer": "Groups it with 37 references: Clitocybula lacerata ×21 (11 documented); Clitocybula abundans ×10 (0 documented); Clitocybula sp. ×3 (2 documented); Clitocybula ×2 (0 documented); +1 more names. Second-best grouping: Groups it with 22 references: Clitocybula lacerata ×19 (9 documented); Clitocybula sp. ×2 (1 documented); Clitocybula ×1 (0 documented).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "question": "Do DNA distances group it the same way?"
     },
     {
      "answer": "Closest: 100.00% Clitocybula lacerata PV121498.1 [unknown]; 99.67% Clitocybula lacerata PZ491501.1 [unknown]; 99.67% Clitocybula lacerata PZ491502.1 [unknown]. Clitocybula's calibrated same-species range is 98.60% or more.",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "question": "How close is it to named references, and are those names documented?"
     },
     {
@@ -261,37 +261,37 @@
   {
    "evidence": [
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "method": "Genus check: adjusted identity to every genus the tool has built",
      "result": "Closest genus: Clitocybula. Best per genus: Clitocybula 100.00% (Clitocybula flavoaurantia) | Megacollybia 83.23% (Megacollybia clitocyboidea). Closest single reference: Clitocybula flavoaurantia HM191745.1 [published; ingroup in Clitocybula tree] 100.00% (query covered 86%)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "method": "Query sequence",
      "result": "569 bases fitted into the reference alignment; full length"
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "method": "Placement on the reference tree (EPA-ng)",
      "result": "Lands on the branch below a group of 2: Clitocybula flavoaurantia ×2 (2 documented); among Clitocybula. Best spot holds 25.04% of the placement weight; 4 spot(s) hold 95%. EDPL 0.00085. Pendant length 0.00731; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Clitocybula ×3 (0 documented); Clitocybula flavoaurantia ×3 (3 documented) (support SH-aLRT/UFBoot 99.7/100)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "method": "Species groups from the tree (mPTP on the tree with the query grafted in)",
      "result": "Groups it with 8 references: Clitocybula ×3 (0 documented); Clitocybula flavoaurantia ×3 (3 documented); Clitocybula sp. KA12-0435 ×1 (0 documented); Clitocybula sp. PDD 89839 ×1 (0 documented)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "method": "Species groups from distances (ASAP, best-scoring grouping decides)",
      "result": "Groups it with 3 references: Clitocybula flavoaurantia ×3 (3 documented). Second-best grouping: Groups it with 3 references: Clitocybula flavoaurantia ×3 (3 documented)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "method": "Adjusted identity (MycoBLAST rules) to every reference",
      "result": "Closest: 100.00% Clitocybula flavoaurantia HM191745.1 [published]; 99.18% Clitocybula flavoaurantia HM191743.1 [published]; 99.01% Clitocybula flavoaurantia HM191744.1 [published]. Clitocybula's calibrated same-species range is 98.60% or more."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
      "method": "How often the tool was right on Clitocybula (benchmark: hide a known sequence, put it back)",
      "result": "Not Clitocybula: 32 right, 0 wrong, 0 unresolved of 32 (right 89.3-100.0%, 95% interval); Same as (a described species): 45 right, 0 wrong, 0 unresolved of 45 (right 92.1-100.0%, 95% interval); 1 test(s) ended Unresolved."
     }
@@ -369,32 +369,32 @@
    "walkthrough": [
     {
      "answer": "Closest genus: Clitocybula. Best per genus: Clitocybula 100.00% (Clitocybula flavoaurantia) | Megacollybia 83.23% (Megacollybia clitocyboidea). Closest single reference: Clitocybula flavoaurantia HM191745.1 [published; ingroup in Clitocybula tree] 100.00% (query covered 86%).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "question": "Which genus is it closest to?"
     },
     {
      "answer": "569 bases fitted into the reference alignment; full length",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "question": "Is the sequence long enough to judge?"
     },
     {
      "answer": "Lands on the branch below a group of 2: Clitocybula flavoaurantia ×2 (2 documented); among Clitocybula. Best spot holds 25.04% of the placement weight; 4 spot(s) hold 95%. EDPL 0.00085. Pendant length 0.00731; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Clitocybula ×3 (0 documented); Clitocybula flavoaurantia ×3 (3 documented) (support SH-aLRT/UFBoot 99.7/100).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "question": "Where does it land on the tree?"
     },
     {
      "answer": "Groups it with 8 references: Clitocybula ×3 (0 documented); Clitocybula flavoaurantia ×3 (3 documented); Clitocybula sp. KA12-0435 ×1 (0 documented); Clitocybula sp. PDD 89839 ×1 (0 documented).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "question": "Which species group does the tree put it in?"
     },
     {
      "answer": "Groups it with 3 references: Clitocybula flavoaurantia ×3 (3 documented). Second-best grouping: Groups it with 3 references: Clitocybula flavoaurantia ×3 (3 documented).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "question": "Do DNA distances group it the same way?"
     },
     {
      "answer": "Closest: 100.00% Clitocybula flavoaurantia HM191745.1 [published]; 99.18% Clitocybula flavoaurantia HM191743.1 [published]; 99.01% Clitocybula flavoaurantia HM191744.1 [published]. Clitocybula's calibrated same-species range is 98.60% or more.",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "question": "How close is it to named references, and are those names documented?"
     },
     {
@@ -406,37 +406,37 @@
   {
    "evidence": [
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "method": "Genus check: adjusted identity to every genus the tool has built",
      "result": "Closest genus: unclear: closest is Gerronema strombodes (99.7%), a neighbour kept in the Clitocybula tree, not a Clitocybula. Best per genus: Megacollybia 89.60% (Megacollybia clitocyboidea) | Clitocybula 87.52% (Clitocybula). Closest single reference: Gerronema strombodes KY242503.1 [unknown; neighbour_not_clitocybula in Clitocybula tree] 99.69% (query covered 98%)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "method": "Query sequence",
      "result": "572 bases fitted into the reference alignment; full length"
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "method": "Placement on the reference tree (EPA-ng)",
      "result": "Lands next to Gerronema strombodes (KY242503.1); among neighbours (not Clitocybula): Gerronema strombodes ×1 (0 documented). Best spot holds 100.00% of the placement weight; 1 spot(s) hold 95%. EDPL 0. Pendant length 0.00163; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Gerronema baishanzuense ×1 (0 documented); Gerronema strombodes ×1 (0 documented) (support SH-aLRT/UFBoot 89.7/99)."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "method": "Species groups from the tree (mPTP on the tree with the query grafted in)",
      "result": "not run (did not land inside Clitocybula)"
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "method": "Species groups from distances (ASAP, best-scoring grouping decides)",
      "result": "not run (did not land inside Clitocybula) Second-best grouping: not run (did not land inside Clitocybula)"
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "method": "Adjusted identity (MycoBLAST rules) to every reference",
      "result": "Closest: 99.69% Gerronema strombodes KY242503.1 [unknown]; 94.73% Gerronema microcarpum OL985973.1 [unknown]; 93.80% Gerronema baishanzuense OL985962.1 [unknown]. Clitocybula's calibrated same-species range is 98.60% or more."
     },
     {
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#benchmark",
      "method": "How often the tool was right on Clitocybula (benchmark: hide a known sequence, put it back)",
      "result": "Not Clitocybula: 32 right, 0 wrong, 0 unresolved of 32 (right 89.3-100.0%, 95% interval); Same as (a described species): 45 right, 0 wrong, 0 unresolved of 45 (right 92.1-100.0%, 95% interval); 1 test(s) ended Unresolved."
     }
@@ -514,32 +514,32 @@
    "walkthrough": [
     {
      "answer": "Closest genus: unclear: closest is Gerronema strombodes (99.7%), a neighbour kept in the Clitocybula tree, not a Clitocybula. Best per genus: Megacollybia 89.60% (Megacollybia clitocyboidea) | Clitocybula 87.52% (Clitocybula). Closest single reference: Gerronema strombodes KY242503.1 [unknown; neighbour_not_clitocybula in Clitocybula tree] 99.69% (query covered 98%).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#genus-check",
      "question": "Which genus is it closest to?"
     },
     {
      "answer": "572 bases fitted into the reference alignment; full length",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#query-sequence",
      "question": "Is the sequence long enough to judge?"
     },
     {
      "answer": "Lands next to Gerronema strombodes (KY242503.1); among neighbours (not Clitocybula): Gerronema strombodes ×1 (0 documented). Best spot holds 100.00% of the placement weight; 1 spot(s) hold 95%. EDPL 0. Pendant length 0.00163; above 0.15 it would count as fitting nowhere well. Smallest well-supported group holding every likely spot: Gerronema baishanzuense ×1 (0 documented); Gerronema strombodes ×1 (0 documented) (support SH-aLRT/UFBoot 89.7/99).",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#placement",
      "question": "Where does it land on the tree?"
     },
     {
      "answer": "not run (did not land inside Clitocybula)",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#mptp",
      "question": "Which species group does the tree put it in?"
     },
     {
      "answer": "not run (did not land inside Clitocybula) Second-best grouping: not run (did not land inside Clitocybula)",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#asap",
      "question": "Do DNA distances group it the same way?"
     },
     {
      "answer": "Closest: 99.69% Gerronema strombodes KY242503.1 [unknown]; 94.73% Gerronema microcarpum OL985973.1 [unknown]; 93.80% Gerronema baishanzuense OL985962.1 [unknown]. Clitocybula's calibrated same-species range is 98.60% or more.",
-     "explanation_url": "https://github.com/donnbialik/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
+     "explanation_url": "https://github.com/mycogeeky/mycoview-placement/blob/main/docs/reading-a-result.md#identity",
      "question": "How close is it to named references, and are those names documented?"
     },
     {

@@ -10,7 +10,7 @@ with at least one somewhere else entirely. We have four.
 
 | # | Where | What it holds | How it stays up to date | What it protects against |
 | --- | --- | --- | --- | --- |
-| 1 | **GitHub** (`donnbialik/mycoview-placement`) | The working copy: every branch, every version | We commit to it | It is the original |
+| 1 | **GitHub** (`mycogeeky/mycoview-placement`) | The working copy: every branch, every version | We commit to it | It is the original |
 | 2 | **Mac Studio**, `~/mycoview-backup/` | An exact copy of every branch and tag, plus a plain folder of `main` to browse | Every night at 3:30, by itself (launchd) | GitHub losing data, or the account being locked |
 | 2b | **Time Machine** on an external drive: **not set up** (Donn chose to skip it for now, 2026-12-11) | Would hold the whole Mac, including copy 2, with hourly history | By itself, every hour | The Mac's own disk failing; getting back yesterday's version of a file |
 | 3 | **Google Drive**, folder `MycoView backups` | `mycoview-placement-latest.bundle` (every branch and tag in one file), one dated bundle per month in `monthly/`, and `LAST-BACKUP.txt` | Written by the Mac every night, through the Google Drive desktop app | The house: fire, theft, both Mac and drive lost at once |
@@ -70,8 +70,8 @@ On the 1st of every month two checks run, and complain if anything is off:
 1. Go to <https://zenodo.org> and click **Log in** → **Log in with GitHub**. Approve the access
    it asks for. (This makes a Zenodo account tied to your GitHub; no new password.)
 2. Click your email address at the top right → **GitHub**.
-3. If `donnbialik/mycoview-placement` is not listed, click **Sync now** and wait a few seconds.
-4. Flip the switch next to `donnbialik/mycoview-placement` to **On**.
+3. If `mycogeeky/mycoview-placement` is not listed, click **Sync now** and wait a few seconds.
+4. Flip the switch next to `mycogeeky/mycoview-placement` to **On**.
 5. That's all. Tell Claude it is on; Claude makes the first release, and Zenodo archives it within
    a few minutes and gives it a DOI.
 

@@ -32,7 +32,7 @@ and see which revision is newest. It cannot read answers, withdraw trees or touc
 3. **Tell the website.** Main dashboard → **Workers & Pages** → `mycogeeky-website` → **Settings → Variables and
    Secrets** → **Add**: Type Text, Name `PUBLISHER_CLIENT_ID`, Value = the Client ID (not the secret), Production.
    Then **Deployments** → latest production deployment → **Retry deployment**.
-4. **Give GitHub the login.** github.com/donnbialik/mycoview-placement → **Settings → Secrets and variables →
+4. **Give GitHub the login.** github.com/mycogeeky/mycoview-placement → **Settings → Secrets and variables →
    Actions** → **New repository secret**, twice: `MYCOVIEW_PUBLISH_CLIENT_ID` = Client ID, and
    `MYCOVIEW_PUBLISH_CLIENT_SECRET` = Client Secret.
 5. **Run it once.** Repository → **Actions** → *Publish reviewer trees* → **Run workflow**. The run's summary lists

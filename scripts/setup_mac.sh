@@ -53,7 +53,7 @@ fi
 
 say "3. The code"
 if [[ ! -d "$REPO/.git" ]]; then
-  git clone https://github.com/donnbialik/mycoview-placement.git "$REPO"
+  git clone https://github.com/mycogeeky/mycoview-placement.git "$REPO"
 else
   git -C "$REPO" pull --ff-only
 fi

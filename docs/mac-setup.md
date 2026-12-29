@@ -12,7 +12,7 @@ least six months away). Moving takes about a day: same programs, same files.
 2. **Open Terminal** (Applications → Utilities → Terminal) and paste this one line:
 
    ```
-   curl -fsSL https://raw.githubusercontent.com/donnbialik/mycoview-placement/main/scripts/setup_mac.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/mycogeeky/mycoview-placement/main/scripts/setup_mac.sh | bash
    ```
 
 3. **If a window asks to install "command line developer tools"**, click Install, wait for
