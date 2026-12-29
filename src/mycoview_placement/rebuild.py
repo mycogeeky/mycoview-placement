@@ -304,7 +304,7 @@ def run_rebuild(job: dict, bundle: dict, out: Path, *, threads: int = 4, bin_dir
         credits.append(f"Partitioned models ({CITE['partitions'][0]})")
     else:
         credits.append(f"trimAl {tr_v} ({CITE['trimAl'][0]})")
-    credits.append(f"Rebuild: mycoview-placement {__version__} (https://github.com/donnbialik/mycoview-placement)")
+    credits.append(f"Rebuild: mycoview-placement {__version__} (https://github.com/mycogeeky/mycoview-placement)")
     result = dict(
         contract=RESULT_CONTRACT,
         engine=dict(name="mycoview-placement", version=__version__),

@@ -32,7 +32,7 @@ esac
 
 mkdir -p "$BIN" "$AGENTS"
 if [[ -f "$HERE/mac_backup.sh" ]]; then cp "$HERE/mac_backup.sh" "$BIN/mac_backup.sh"
-else curl -fsSL https://raw.githubusercontent.com/donnbialik/mycoview-placement/main/scripts/backup/mac_backup.sh -o "$BIN/mac_backup.sh"; fi
+else curl -fsSL https://raw.githubusercontent.com/mycogeeky/mycoview-placement/main/scripts/backup/mac_backup.sh -o "$BIN/mac_backup.sh"; fi
 chmod 755 "$BIN/mac_backup.sh"
 
 write_plist() {  # label, extra-argument-or-empty, calendar-dict

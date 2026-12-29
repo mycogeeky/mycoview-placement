@@ -318,7 +318,7 @@ def add_alignment(tdir: Path, bundle: dict, tip_labels: list, gdir: Path, embed:
     bundle["alignment"] = dict(
         file=f"{bundle['id']}.alignment.fasta.gz", sha256=hashlib.sha256(gzb).hexdigest(), fasta_sha256=hashlib.sha256(raw).hexdigest(),
         sequences=len(names), columns=cols.pop(),
-        source="https://github.com/donnbialik/mycoview-placement/tree/main/" + source_path(gdir) + "/" + tdir.relative_to(gdir).as_posix() + "/alignment.fasta",
+        source="https://github.com/mycogeeky/mycoview-placement/tree/main/" + source_path(gdir) + "/" + tdir.relative_to(gdir).as_posix() + "/alignment.fasta",
         about=(("The alignment the tree was built from: each locus aligned with MAFFT and trimmed with trimAl, then joined end "
                 "to end in this order: " + "; ".join(f"{l} columns {a}-{b}" for l, a, b in locus_ranges(bundle)) +
                 ". A specimen without a locus has gaps there.") if multi else
@@ -593,7 +593,7 @@ def main() -> int:
         outgroups=build.get("outgroups", []), programs=build.get("programs", {}),
         exported=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         exporter=f"mycoview-placement {__version__} scripts/export_tree_review.py",
-        source="https://github.com/donnbialik/mycoview-placement/tree/main/" + source_path(gdir),
+        source="https://github.com/mycogeeky/mycoview-placement/tree/main/" + source_path(gdir),
         status="computationally generated",
         counts=dict(tips=len(tips), needs_review=len(review), documented_but_disagrees=sum(r["documented"] for r in review.values()),
                     curator_questions=sum(1 for r in review.values() if r["curator_question"]),
@@ -607,7 +607,7 @@ def main() -> int:
         tip_fields=TIP_FIELDS, tips=tip_rows, review=review, tip_notes=tip_notes, papers=papers,
         sections=sections, clock=CLOCK, support=SUPPORT_MULTI if multi else SUPPORT, newick=tree_text,
         **extra,
-        methods=tree_methods(tdir, build, multi, "https://github.com/donnbialik/mycoview-placement/tree/main/" + source_path(gdir)),
+        methods=tree_methods(tdir, build, multi, "https://github.com/mycogeeky/mycoview-placement/tree/main/" + source_path(gdir)),
         credits=[
             ("Tree: six loci (ITS, LSU, SSU, tef1, rpb1, rpb2) concatenated and partitioned; ITSx 1.1.3, MAFFT, trimAl, "
              "IQ-TREE 3 with partition models (Chernomor et al. 2016), gCF (Minh et al. 2020) and sCF (Mo et al. 2022); "

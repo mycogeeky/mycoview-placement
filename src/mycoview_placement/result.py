@@ -24,7 +24,7 @@ from .provenance import Provenance, counts_as_support
 RESULT_CONTRACT = "mv-placement-result/1"
 JOB_CONTRACT = "mv-placement-job/1"
 ENGINE_NAME = "mycoview-placement"
-DOCS_BASE = "https://github.com/donnbialik/mycoview-placement/blob/{ref}/docs/reading-a-result.md"
+DOCS_BASE = "https://github.com/mycogeeky/mycoview-placement/blob/{ref}/docs/reading-a-result.md"
 
 # Shown with every result (decision of 7 Dec 2026, Atlas design, docs/atlas/DESIGN.md in mycoview-website):
 # ASAP and mPTP propose partitions of the data. They can find population structure as readily as species, so their
@@ -154,7 +154,7 @@ CITATIONS = {
                                   "package for analysing and predicting DNA sequence similarity cutoffs for fungal "
                                   "sequence identification. Mol. Ecol. Resour. 22: 2793-2809. doi:10.1111/1755-0998.13651 "
                                   "(their method; MycoView's own simpler implementation, scripts/refseq_review/family_cutoffs.py)"),
-    ENGINE_NAME: "MycoView placement engine, https://github.com/donnbialik/mycoview-placement (BSD 3-Clause)",
+    ENGINE_NAME: "MycoView placement engine, https://github.com/mycogeeky/mycoview-placement (BSD 3-Clause)",
 }
 ASAP_SOURCE = "command-line C source, iTaxoTools ASAPy commit 7cd38ba"
 

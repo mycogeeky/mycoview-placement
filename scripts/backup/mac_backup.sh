@@ -9,8 +9,8 @@
 # folder. launchd runs it (scripts/backup/install_backup_mac.sh sets that up).
 set -uo pipefail
 
-REPO_URL="https://github.com/donnbialik/mycoview-placement.git"
-API="https://api.github.com/repos/donnbialik/mycoview-placement"
+REPO_URL="https://github.com/mycogeeky/mycoview-placement.git"
+API="https://api.github.com/repos/mycogeeky/mycoview-placement"
 BACKUP="${MYCOVIEW_BACKUP_HOME:-$HOME/mycoview-backup}"
 MIRROR="$BACKUP/mycoview-placement.git"     # every branch and tag, exactly as on GitHub
 WORK="$BACKUP/mycoview-placement"           # ordinary folder of the main branch, to browse
