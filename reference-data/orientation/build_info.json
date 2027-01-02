@@ -3,16 +3,16 @@
  "query": "PRJNA177353[BioProject]",
  "records": 20388,
  "type_material": 20310,
- "built": "2026-12-12T07:11:37Z",
+ "built": "2027-01-02T14:56:56Z",
  "citation": "Schoch C.L. et al. 2014. Finding needles in haystacks: linking scientific names, reference specimens and molecular data for Fungi. Database 2014: bau061. doi:10.1093/database/bau061",
  "files": {
-  "refseq_its_fungi.fasta.gz": "29e3ee1274b8264cf30f2e495323eeec0fb426eb054ded235c48c2c0fa948881",
-  "refseq_its_fungi.tsv.gz": "f5fe6c1879278d898d7b1096025a152aaeed8804d12b830da466104bc728acbd",
-  "refseq_sources.tsv.gz": "33b345a3ea0dfbaa5ff25467fa073b71e14a1256aca64291dfa78ec2a32bf052"
+  "refseq_its_fungi.fasta.gz": "3aa1323e1d90e895ac3cf3ca6740c6d8f2b3fecf8a7285b7e80850251176f1a1",
+  "refseq_its_fungi.tsv.gz": "85bfe1e4ab9df90b19664363f30631aecc409c2454d1a196497e4c0643e2dbe4",
+  "refseq_sources.tsv.gz": "d1064dc00cdd740099e54e2dab8f712d292f711a7a9d92d9e54eb12ec1fea61e"
  },
  "type_supplement": {
   "records": 63,
-  "built": "2026-12-15T17:25:35Z",
+  "built": "2027-01-02T14:56:57Z",
   "rule": "MycoView type sequences for names NCBI's curated set lacks (NCBI curated-set review, 15 Dec 2026)",
   "files": {
    "type_supplement.fasta.gz": "39f181b3d15af883186da84fa88bda74360937f3d1cdd6a117e68cf21abec977",

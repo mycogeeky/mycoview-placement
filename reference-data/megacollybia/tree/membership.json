@@ -1,9 +1,9 @@
 {
  "genus": "Megacollybia",
- "rules": "0.18.0",
- "built": "2026-12-15",
+ "rules": "0.18.1",
+ "built": "2027-01-02",
  "orientation_db": {
-  "built": "2026-12-12T07:11:37Z",
+  "built": "2027-01-02T14:56:56Z",
   "records": 20388,
   "citation": "Schoch C.L. et al. 2014. Finding needles in haystacks: linking scientific names, reference specimens and molecular data for Fungi. Database 2014: bau061. doi:10.1093/database/bau061"
  },
